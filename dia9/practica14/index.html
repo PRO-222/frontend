@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizaciones de monedas</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<table id="cotizacion">
+    <!--colspan="4": el título ocupa las 4 columnas-->
+    <tr>
+        <th colspan="3">Cotizaciones de monedas</th>
+    </tr>
+    <tr class="center">
+        <th class="center">Moneda</th>
+        <th>Compra</th>
+        <th>Venta</th>
+    </tr>
+    <tr>
+        <td  class="center">Dolar</td>
+        <td class="right">6.030🔻</td>
+        <td class="right">6.130🔻</td>
+    </tr>
+    <tr>
+        <td  class="left">Euro</td>
+        <td class="right">7.300🟰</td>
+        <td class="right">7.650🟰</td>
+    </tr>
+     <tr>
+        <td  class="left">Real</td>
+        <td class="right">1.130🟰</td>
+        <td class="right">1.190🟰</td>
+    </tr>
+     <tr>
+        <td  class="left">Peso argentino</td>
+        <td class="right">4🟰</td>
+        <td class="right">4,6🟰</td>
+    </tr>
+    <!--rowspan="2": la etiqueta abarca fila IVA y fila TOTAL-->
+    <tr>
+        <td class="center" colspan="3"><button class="resaltado" id="fecha">Ultima actualización: </button> </td>
+    
+    </tr>
+   
+</table>
+</body>
+<script src="script.js"></script>
+</html>

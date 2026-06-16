@@ -1,0 +1,37 @@
+#cotizacion {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: sans-serif;
+
+
+}
+
+#cotizacion td{
+    border: solid;
+
+}
+
+#cotizacion th {
+background-color: #193363;
+color: white;
+padding: 8px;
+
+}
+#cotizacion td {
+padding: 6px 8px;
+border-bottom: 1px solid #414f77;
+
+}
+#cotizacion tr:nth-child(even) {
+background-color: #6e94ac;
+}
+
+.center {
+    text-align: center;
+}
+.right {
+    text-align: right;
+}
+.resaltado {
+    font-size: 22pt;
+}

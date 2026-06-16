@@ -1,0 +1,33 @@
+#venta {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: sans-serif;
+
+}
+
+#venta td{
+    border: solid;
+
+}
+
+#venta th {
+background-color: #2e5d3a;
+color: white;
+padding: 8px;
+
+}
+#venta td {
+padding: 6px 8px;
+border-bottom: 1px solid #3e403b;
+
+}
+#venta tr:nth-child(even) {
+background-color: #748360;
+}
+
+.center {
+    text-align: center;
+}
+.right {
+    text-align: right;
+}
