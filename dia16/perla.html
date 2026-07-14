@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es-PY">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyería La Perla</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css"/>
+   
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+   <style>
+
+
+:root{
+    --principal:#1c1c1c;
+    --secundario:#c9a24b;
+    --fondo:#f5f0f6;
+}
+
+body {
+    background: var(--fondo);
+    color: var(--principal);
+    margin: 0;
+    padding-top: 70px; /* 👈 ESTE ES EL IMPORTANTE */
+}
+
+
+/* Encabezado */
+
+/*========================*/
+/* ENCABEZADO */
+/*========================*/
+
+.fixed-top{
+
+    background:#1c1c1c;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.35);
+
+}
+
+/* Logo */
+
+.encabezado-logo{
+
+    background:#1c1c1c;
+
+    text-align:center;
+
+    padding-top:5px;
+
+    padding-bottom:8px;
+
+}
+
+/* Imagen */
+
+.logo-principal{
+
+    width: 60px;
+
+    margin-bottom:8px;
+    filter: drop-shadow(0 0 8px rgba(201, 162, 75, .4));
+
+    transition:.4s;
+
+}
+
+/* Animación */
+
+.logo-principal:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* Nombre */
+
+.encabezado-logo h1{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size: 32px;
+
+    font-weight:500;
+
+    color:#c9a24b;
+
+    margin:0;
+
+    letter-spacing:4px;
+
+}
+
+
+/* Subtítulo */
+
+.subtitulo{
+
+    color:#f5f0f6;
+
+    margin-top:8px;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    font-size:12px;
+}
+
+
+/* Línea dorada */
+
+.subtitulo::after{
+
+    content:"";
+
+    display:block;
+
+    width:180px;
+
+    height:2px;
+
+    background:#c9a24b;
+
+    margin:15px auto 0;
+
+}
+
+
+h1{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size: 45px;
+
+    font-weight:400;
+
+    letter-spacing:8px;
+
+    color:#c9a24b;
+
+    text-align:center;
+
+    margin:0;
+
+    padding:18px;
+
+    text-transform:uppercase;
+
+    text-shadow:1px 1px 6px rgba(0,0,0,.35);
+
+}
+
+/* Navbar */
+
+.navbar{
+  background:var(--principal) !important;
+  min-height: 50px;
+  height: auto !important;
+  min-height: 50px !important;
+  padding-top: 5px !important;
+  padding-bottom: 5px !important;
+  font-size: 14px;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand{
+    color:white !important;
+    font-size: 18px;
+}
+
+.navbar .nav-link:hover,
+.navbar .navbar-brand:hover{
+    color:var(--secundario) !important;
+}
+
+.nav-link{
+
+    color:white !important;
+
+    font-weight:500;
+    font-size: 14px;
+
+}
+
+.nav-link:hover{
+
+    color:#c9a24b !important;
+
+}
+
+/* Botones */
+
+.btn{
+    background:var(--secundario);
+    color:white;
+}
+.btn{
+
+    background:#c9a24b;
+
+    border:none;
+
+    color:#1c1c1c;
+
+    font-weight:bold;
+
+}
+
+.btn:hover{
+    background:#b88d31;
+    color:white;
+}
+
+/* Carousel */
+
+.carousel-item img{
+    height:600px;
+    object-fit:cover;
+    margin-top: 0px;
+}
+
+/* Cards */
+
+.card{
+    border:none;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card-title{
+    color:var(--secundario);
+}
+
+/* Imágenes */
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+/* Formularios */
+
+.form-control:focus{
+    border-color:var(--secundario);
+    box-shadow:0 0 8px rgba(201,162,75,.5);
+}
+.form-control{
+
+    background:#2b2b2b;
+
+    color:white;
+
+    border:1px solid #c9a24b;
+
+}
+.form-control::placeholder{
+
+    color:#ddd;
+
+}
+
+</style>
+
+</head>
+<body>
+<div class="fixed-top">
+
+    <!-- Encabezado -->
+    <div class="encabezado-logo"   style="margin:0;padding: 0;">
+
+        <img src="img/logo_perla.png"
+             alt="Logo La Perla"
+             class="logo-principal"  style="margin:0;padding: 0;">
+
+        <h1   style="margin:0;padding: 0;">LA PERLA</h1>
+
+        <p class="subtitulo">
+            Joyas y Accesorios
+        </p>
+
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Inicio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Tienda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"></a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Categoría
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Joyas</a></li>
+            <li><a class="dropdown-item" href="#">Relojes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Bolsos y carteras</a></li>
+            <li><a class="dropdown-item" href="#">Accesorios</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+        </li>
+        <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Regalos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Compromiso y Boda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Promociones</a></li>
+
+
+                
+                      
+                     
+
+        <!-- Buscador -->
+        <form class="d-flex ms-auto">
+            <input class="form-control me-2"
+                 type="search"
+                 placeholder="Buscar">
+
+             <button class="btn"
+                 style="background-color: rgb(88,83,62); color:white;">
+                 Buscar
+             </button>
+         </form>
+
+       </div>
+
+        </div>
+
+    </nav>
+    
+
+</div>
+<!--============================-->
+<!-- ***Sección 2: Carousel**** -->
+<!--============================-->
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5" aria-label="Slide 6"></button>
+
+
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/fondo1.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/aros2.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/pulsera2.jpg" class="d-block w-100" alt="...">
+    </div>
+     <div class="carousel-item">
+      <img src="img/cartera1.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/medalla_faberge1_rubí.avif" class="d-block w-100" alt="...">
+    </div>
+     <div class="carousel-item">
+      <img src="img/reloj_faberge1.avif" class="d-block w-100" alt="...">
+    </div>
+
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!--============================-->
+<!-- *****Sección 3: Card*****  -->
+<!--============================-->
+
+<section id="producto" class="container py-5">
+  <h2 class="text-center mb-4">Nuestros productos</h2>
+
+  <div class="row g-4">
+    <div class="col-md-3">
+    <div class="card">
+      <img src="img/brasalete2.avif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Joyería</h5>
+        <p class="card-text">Realza tu estilo con esta exclusiva línea de joyería de lujo, elaborada con materiales de alta calidad y un acabado impecable. Su diseño elegante la convierte en el complemento perfecto para ocasiones especiales o para lucir sofisticada todos los días.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="card">
+      <img src="img/reloj1.avif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Relojería</h5>
+        <p class="card-text">Más que un accesorio, un símbolo de elegancia y distinción. Fabricado con materiales de alta calidad y un diseño sofisticado, este reloj combina precisión, estilo y exclusividad para acompañarte en cada momento importante.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="card">
+      <img src="img/cartera2.avif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Bolsos</h5>
+        <p class="card-text">Descubre la combinación perfecta de elegancia, funcionalidad y exclusividad. Nuestros bolsos y carteras están diseñados con acabados de alta calidad para complementar tu estilo con distinción en cualquier ocasión.</p>
+      </div>
+    </div>
+  </div>  
+  <div class="col-md-3">
+    <div class="card">
+      <img src="img/gemelos1.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Accesorios</h5>
+        <p class="card-text">Complementa tu estilo con accesorios cuidadosamente seleccionados por su calidad, diseño y exclusividad. Cada pieza está pensada para resaltar tu personalidad con elegancia y buen gusto.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+  </div>
+</div> <!--fin fila-->
+</section>
+
+
+<!--===================================-->
+<!-- Sección 4: Formulario de contacto -->
+<!--===================================-->
+
+<section id="contacto" class="container py-5">
+  <h2 class="text-center mb-4">Contáctanos</h2>
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="form-floating mb-3">
+      <input type="text" class="form-control" id="nombre" placeholder="name@example.com">
+      <label for="floatingInputDisabled">Nombre y Apellido</label>
+      </div>
+<div class="form-floating mb-3">
+  <input type="email" class="form-control" id="email" placeholder="name@example.com">
+      <label for="floatingInputDisabled">Email</label>
+      </div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Comentarios</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+
+<br>
+<div class="col-12">
+    <button class="btn btn-primary" type="submit">Enviar</button>
+ </div>
+    </div>
+
+  </div>
+
+</section>
+<!--============================-->
+<!-- *****Sección 5: Footer***  -->
+<!--============================-->
+
+<div class="card text-center">
+  <div class="card-header">
+    Desarrollado por:
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">PRO - Joyería LA PERLA<sup>&copy;</sup></h5>
+    <p>Todos los derechos reservados <sup>&copy;</sup></p>
+    <p class="card-text"></p>
+    <a href="#" class="btn btn-primary">Elegancia que perdura</a>
+  </div>
+  <div class="card-footer text-body-secondary">
+    2026
+  </div>
+</div>
+
+    <label ></label>
+</div>
+
+    <script src="js/bootstrap.bundle.min.js"> </script>
+</body>
+</html>

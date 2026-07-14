@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Documento PDF</title>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- jsPDF (bundle UMD) -->
+    <script src="https://unpkg.com/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+
+    <!-- html2canvas: lo necesita doc.html() para capturar el contenido -->
+    <script src="https://unpkg.com/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+</head>
+<body>
+    
+
+    <div id="content">
+        <h2>Ejemplo de uso de jsPDF</h2>
+        <p>Esto es otro texto</p>
+    </div>
+
+    <button id="btnGenerar">Generar PDF</button>
+
+    <script>
+
+        $(document).ready(function () {
+
+            $("#btnGenerar").on("click", function () {
+
+                // El bundle UMD expone la librería en window.jspdf
+               const { jsPDF } = window.jspdf;
+               const doc = new jsPDF({
+               orientation: "portrait",
+               unit: "mm",
+               format: "a4"
+                });
+
+                doc.html(document.getElementById("content"), {
+                callback: function (doc) {
+                doc.save("documento.pdf");
+                },
+                 x: 10,
+                 y: 10,
+                 width: 190,
+                 windowWidth: 718
+                });
+
+                
+                });
+
+            });
+
+        
+
+    </script>
+
+</body>
+</html>

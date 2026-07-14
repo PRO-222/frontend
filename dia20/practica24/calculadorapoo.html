@@ -1,0 +1,44 @@
+<script>
+    class Calculadora {
+        #num1; #num2; #resultado;
+        constructor(){
+            this.#num1 = 0;
+            this.#num2 = 0;
+           this.#resultado = 0;
+        }
+        cargarNumeros(x,y){
+            this.#num1 = x;
+            this.#num2 = y;
+        }
+        sumar(){
+            this.#resultado = this.#num1 + this.#num2;
+            return this.#resultado;
+        }
+        restar(){
+            this.#resultado = this.#num1 - this.#num2;
+            return this.#resultado;
+        }
+        multiplicar(){
+            this.#resultado = this.#num1 * this.#num2;
+            return this.#resultado;
+        }
+        dividir(){
+            this.#resultado = this.#num1 / this.#num2;
+            return this.#resultado;
+        }
+    }
+</script>
+<h1>Calculadora Casio</h1>
+<script>
+    casio = new Calculadora();
+    casio.cargarNumeros(45, 7);
+    document.write("<br>La suma es: " + casio.sumar());
+    casio.cargarNumeros(11, 11);
+    document.write("<br>La suma es: " + casio.sumar());
+     casio.cargarNumeros(11, 5);
+    document.write("<br>La resta es: " + casio.restar());
+     casio.cargarNumeros(11, 2);
+    document.write("<br>La multiplicación es: " + casio.multiplicar());
+     casio.cargarNumeros(22, 11);
+    document.write("<br>La división es: " + casio.dividir());
+</script>

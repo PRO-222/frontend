@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevStudio Py - Desarrollo Web y Software a Medida</title>
+    <!-- CDN de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilos base adicionales si fueran necesarios en el futuro */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased font-sans">
+
+    <!-- ========================================== -->
+    <!-- SECTION: HEADER & NAVIGATION               -->
+    <!-- ========================================== -->
+    <header class="w-full bg-white shadow-sm sticky top-0 z-50">
+        <!-- El contenido de la navegación irá aquí -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-black tracking-tight text-blue-600">
+                        DevStudio<span class="text-gray-900">.py</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8 font-medium">
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">Inicio</a>
+                    <a href="#servicios" class="text-gray-600 hover:text-blue-600 transition-colors">Servicios</a>
+                    <a href="#planes" class="text-gray-600 hover:text-blue-600 transition-colors">Planes</a>
+                    <a href="#cotizador" class="text-gray-600 hover:text-blue-600 transition-colors">Cotizador</a>
+                    <a href="#contacto" class="text-gray-600 hover:text-blue-600 transition-colors">Contacto</a>
+                </nav>
+
+                <div class="flex md:hidden">
+                    <button id="menu-btn" type="button" class="text-gray-600 hover:text-blue-600 focus:outline-none" aria-label="Abrir menú">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-6 space-y-3 shadow-inner">
+            <a href="#" class="block text-gray-600 hover:text-blue-600 font-medium transition-colors">Inicio</a>
+            <a href="#servicios" class="block text-gray-600 hover:text-blue-600 font-medium transition-colors">Servicios</a>
+            <a href="#planes" class="block text-gray-600 hover:text-blue-600 font-medium transition-colors">Planes</a>
+            <a href="#cotizador" class="block text-gray-600 hover:text-blue-600 font-medium transition-colors">Cotizador</a>
+            <a href="#contacto" class="block text-gray-600 hover:text-blue-600 font-medium transition-colors">Contacto</a>
+        </div>
+
+    </header>
+
+    <main>
+        <!-- ========================================== -->
+        <!-- SECTION: HERO                              -->
+        <!-- ========================================== -->
+        <section id="hero" class="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-gray-100 py-16 md:py-28">
+            <!-- Introducción e impacto visual principal -->
+            <!-- ========================================== -->
+        <!-- SECTION: HERO                              -->
+        <!-- ========================================== -->
+            <!-- Círculos decorativos abstractos de fondo -->
+            <div class="absolute top-0 right-0 -mt-12 -mr-12 w-96 h-96 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-40 pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 -mb-12 -ml-12 w-96 h-96 bg-indigo-100 rounded-full mix-blend-multiply filter blur-3xl opacity-40 pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <!-- Grid de 2 columnas en desktop (md:grid-cols-2), apilado por defecto en mobile -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    
+                    <!-- Columna Izquierda: Textos y Botones de Acción -->
+                    <div class="space-y-6 text-center md:text-left">
+                        <div class="inline-flex items-center space-x-2 bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-semibold tracking-wide uppercase">
+                            <span>Desarrollo Local con Calidad Global</span>
+                        </div>
+                        
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 leading-tight">
+                            Impulsamos el éxito de las <span class="text-blue-600 block sm:inline">Pymes paraguayas</span> en internet
+                        </h1>
+                        
+                        <p class="text-lg text-gray-600 max-w-xl mx-auto md:mx-0">
+                            Diseñamos sitios web profesionales y software a medida que transforman tu negocio tradicional en una máquina digital de generar clientes.
+                        </p>
+                        
+                        <!-- Botones de Acción con scroll suave nativo por el CSS -->
+                        <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 pt-2">
+                            <a href="#contacto" class="inline-flex items-center justify-center px-6 py-3.5 border border-transparent text-base font-medium rounded-lg text-white bg-blue-600 hover:bg-blue-700 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+                                Solicitar Presupuesto
+                            </a>
+                            <a href="#planes" class="inline-flex items-center justify-center px-6 py-3.5 border border-gray-300 text-base font-medium rounded-lg text-gray-700 bg-white hover:bg-gray-50 shadow-sm transition-all transform hover:-translate-y-0.5">
+                                Ver Planes
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Elemento Visual (Mockup conceptual para Desktop) -->
+                    <div class="relative hidden md:flex justify-center items-center">
+                        <!-- Ventana/Card Principal -->
+                        <div class="bg-white rounded-2xl shadow-2xl p-6 border border-gray-100 max-w-md transform rotate-1 hover:rotate-0 transition-transform duration-300">
+                            <div class="flex items-center space-x-2 pb-4 border-b border-gray-100">
+                                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                                <span class="text-xs text-gray-400 font-mono pl-2">devstudio.com.py/tu-pyme</span>
+                            </div>
+                            <div class="mt-4 space-y-4">
+                                <div class="h-40 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center text-white font-bold text-lg text-center p-4">
+                                    Tu Nueva Web Aquí 🚀
+                                </div>
+                                <div class="h-4 bg-gray-200 rounded w-3/4"></div>
+                                <div class="h-4 bg-gray-200 rounded w-1/2"></div>
+                                <div class="flex justify-between items-center pt-2">
+                                    <div class="h-8 w-24 bg-blue-100 rounded-md"></div>
+                                    <div class="h-6 w-12 bg-gray-100 rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Mini Card Flotante (Estilo Dashboard / Éxito) -->
+                        <div class="absolute -bottom-4 -left-4 bg-white rounded-xl shadow-xl p-4 border border-gray-50 flex items-center space-x-3 transform -rotate-3 animate-bounce" style="animation-duration: 4s;">
+                            <div class="p-2 bg-green-100 text-green-600 rounded-lg">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 font-medium">Ventas Online</p>
+                                <p class="text-sm font-bold text-gray-800">+150% Crecimiento</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        
+
+        </section>
+
+
+        <!-- ========================================== -->
+        <!-- SECTION: SERVICIOS                         -->
+        <!-- ========================================== -->
+        <section id="servicios" class="py-20 bg-white">
+            <!-- Catálogo de soluciones y desarrollo a medida -->
+            <!-- ========================================== -->
+        <!-- SECTION: SERVICIOS                         -->
+        <!-- ========================================== -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Encabezado de la sección -->
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
+                        Soluciones digitales para hacer crecer tu negocio
+                    </h2>
+                    <p class="text-lg text-gray-600">
+                        Desarrollamos herramientas a la medida de tus objetivos comerciales con la última tecnología del mercado.
+                    </p>
+                </div>
+
+                <!-- Grilla responsiva adaptada: 1 col en mobile, 2 en tablets (sm), 3 en escritorio (lg) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Tarjeta 1: Landing Page -->
+                    <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border-blue-500 group">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 transition-colors group-hover:bg-blue-600 group-hover:text-white">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Landing Page</h3>
+                        <p class="text-gray-600">Páginas de aterrizaje de alto impacto optimizadas para convertir visitas en ventas directas.</p>
+                    </div>
+
+                    <!-- Tarjeta 2: Sitios Corporativos -->
+                    <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border-blue-500 group">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 transition-colors group-hover:bg-blue-600 group-hover:text-white">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Sitios Corporativos</h3>
+                        <p class="text-gray-600">Presencia web profesional y elegante para consolidar la credibilidad de tu empresa.</p>
+                    </div>
+
+                    <!-- Tarjeta 3: Tiendas Online -->
+                    <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border-blue-500 group">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 transition-colors group-hover:bg-blue-600 group-hover:text-white">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Tiendas Online</h3>
+                        <p class="text-gray-600">E-commerce robustos con carritos de compra y pasarelas de pago listas para facturar.</p>
+                    </div>
+
+                    <!-- Tarjeta 4: Mantenimiento y Soporte -->
+                    <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border-blue-500 group">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 transition-colors group-hover:bg-blue-600 group-hover:text-white">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Mantenimiento y Soporte</h3>
+                        <p class="text-gray-600">Monitoreo continuo, actualizaciones de seguridad y optimización técnica asegurada.</p>
+                    </div>
+
+                </div>
+            </div>
+         
+        </section>
+
+
+        <!-- ========================================== -->
+        <!-- SECTION: PLANES                            -->
+        <!-- ========================================== -->
+        <section id="planes" class="py-20 bg-gray-100">
+            <!-- Tabla de precios o paquetes sugeridos -->
+       
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Encabezado de Sección -->
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
+                        Planes transparentes a la medida de tu presupuesto
+                    </h2>
+                    <p class="text-lg text-gray-600">
+                        Inversiones claras, sin costos ocultos. Elegí el esquema que mejor responda al momento actual de tu empresa.
+                    </p>
+                </div>
+
+                <!-- Grilla de Tarjetas: 1 en mobile, 3 en pantallas grandes (lg) -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                    
+                    <!-- Plan 1: Landing -->
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-8 flex flex-col justify-between transition-all duration-300 hover:shadow-xl">
+                        <div class="space-y-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Landing</h3>
+                                <p class="text-sm text-gray-500 mt-1">Ideal para campañas específicas o lanzamientos rápidos.</p>
+                            </div>
+                            <div class="flex items-baseline text-gray-900">
+                                <span class="text-3xl font-extrabold tracking-tight">₲. 490.000</span>
+                                <span class="ml-1 text-sm font-semibold text-gray-500">/pago único</span>
+                            </div>
+                            
+                            <!-- Lista de features -->
+                            <ul class="border-t border-gray-100 pt-6 space-y-4 text-sm text-gray-600">
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span><strong>8 horas</strong> de desarrollo dedicadas</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Hosting SSD de <strong>500 MB</strong> incluido</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Diseño 100% responsivo</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Formulario básico de contacto</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="pt-8">
+                            <a href="#contacto" class="block w-full text-center px-6 py-3 border border-blue-600 text-sm font-semibold rounded-lg text-blue-600 bg-white hover:bg-blue-50 transition-colors">
+                                Elegir este plan
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Plan 2: Corporativo (Destacado "Más elegido") -->
+                    <div class="bg-white rounded-2xl shadow-xl border-2 border-blue-600 p-8 flex flex-col justify-between relative transform lg:-translate-y-2 transition-all duration-300 hover:shadow-2xl">
+                        <div class="absolute top-0 right-1/2 transform translate-x-1/2 -translate-y-1/2 bg-blue-600 text-white text-xs font-bold uppercase tracking-max px-4 py-1.5 rounded-full shadow-md">
+                            Más elegido
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Corporativo</h3>
+                                <p class="text-sm text-gray-500 mt-1">Estructura formal para empresas en pleno crecimiento.</p>
+                            </div>
+                            <div class="flex items-baseline text-gray-900">
+                                <span class="text-3xl font-extrabold tracking-tight">₲. 1.240.000</span>
+                                <span class="ml-1 text-sm font-semibold text-gray-500">/pago único</span>
+                            </div>
+                            
+                            <ul class="border-t border-gray-100 pt-6 space-y-4 text-sm text-gray-600">
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span><strong>20 horas</strong> de desarrollo dedicadas</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Hosting SSD de <strong>2000 MB</strong> incluido</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Hasta 5 secciones internas (Multi-page)</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Integración con WhatsApp Business</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="pt-8">
+                            <a href="#contacto" class="block w-full text-center px-6 py-3 border border-transparent text-sm font-semibold rounded-lg text-white bg-blue-600 hover:bg-blue-700 shadow-md transition-colors">
+                                Elegir este plan
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Plan 3: Avanzado -->
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-8 flex flex-col justify-between transition-all duration-300 hover:shadow-xl">
+                        <div class="space-y-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Avanzado</h3>
+                                <p class="text-sm text-gray-500 mt-1">Para demandas de software a medida y alta concurrencia.</p>
+                            </div>
+                            <div class="flex items-baseline text-gray-900">
+                                <span class="text-3xl font-extrabold tracking-tight">₲. 2.480.000</span>
+                                <span class="ml-1 text-sm font-semibold text-gray-500">/base inicial</span>
+                            </div>
+                            
+                            <ul class="border-t border-gray-100 pt-6 space-y-4 text-sm text-gray-600">
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span><strong>40 horas</strong> de desarrollo dedicadas</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Despliegue en <strong>VPS Linux</strong> dedicado</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Base de datos relacional integrada</span>
+                                </li>
+                                <li class="flex items-center space-x-3">
+                                    <svg class="flex-shrink-0 w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    <span>Panel de administración a medida</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="pt-8">
+                            <a href="#contacto" class="block w-full text-center px-6 py-3 border border-blue-600 text-sm font-semibold rounded-lg text-blue-600 bg-white hover:bg-blue-50 transition-colors">
+                                Elegir este plan
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- ========================================== -->
+        <!-- SECTION: COTIZADOR                         -->
+        <!-- ========================================== -->
+        <section id="cotizador" class="py-20 bg-white">
+            <!-- Herramienta interactiva para estimar presupuestos -->
+           
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Encabezado de Sección -->
+                <div class="text-center mb-12 space-y-3">
+                    <h2 class="text-3xl font-extrabold text-gray-900 tracking-tight sm:text-4xl">
+                        Cotizá tu proyecto al instante
+                    </h2>
+                    <p class="text-lg text-gray-600">
+                        Seleccioná un esquema base y sumá los adicionales que necesites para armar un presupuesto a tu medida.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 border border-gray-200 rounded-3xl p-6 sm:p-10 shadow-sm grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                    
+                    <!-- Formulario de Selección (Ocupa 2 columnas en pantallas medianas) -->
+                    <div class="md:col-span-2 space-y-8">
+                        
+                        <!-- 1. Selección del Plan Base (Radio Buttons) -->
+                        <div class="space-y-4">
+                            <h3 class="text-base font-bold uppercase tracking-wider text-blue-600">
+                                1. Seleccioná tu Plan Base
+                            </h3>
+                            <div class="grid grid-cols-1 gap-3">
+                                <label class="relative flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="radio" name="plan_base" value="landing" data-precio="490000" class="h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500" checked>
+                                    <div class="ml-3 flex justify-between w-full items-center">
+                                        <span class="font-medium text-gray-900">Plan Landing</span>
+                                        <span class="text-sm font-bold text-gray-600">₲. 490.000</span>
+                                    </div>
+                                </label>
+
+                                <label class="relative flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="radio" name="plan_base" value="corporativo" data-precio="1240000" class="h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500">
+                                    <div class="ml-3 flex justify-between w-full items-center">
+                                        <span class="font-medium text-gray-900">Plan Corporativo</span>
+                                        <span class="text-sm font-bold text-gray-600">₲. 1.240.000</span>
+                                    </div>
+                                </label>
+
+                                <label class="relative flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="radio" name="plan_base" value="avanzado" data-precio="2480000" class="h-4 w-4 text-blue-600 border-gray-300 focus:ring-blue-500">
+                                    <div class="ml-3 flex justify-between w-full items-center">
+                                        <span class="font-medium text-gray-900">Plan Avanzado</span>
+                                        <span class="text-sm font-bold text-gray-600">₲. 2.480.000</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 2. Selección de Extras (Checkboxes) -->
+                        <div class="space-y-4">
+                            <h3 class="text-base font-bold uppercase tracking-wider text-blue-600">
+                                2. Añadí Funcionalidades y Extras
+                            </h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="checkbox" name="extra_contacto" data-precio="50000" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                    <div class="ml-3">
+                                        <p class="text-sm font-medium text-gray-900">Contacto avanzado</p>
+                                        <p class="text-xs text-gray-500">₲. 50.000</p>
+                                    </div>
+                                </label>
+
+                                <label class="flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="checkbox" name="extra_whatsapp" data-precio="80000" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                    <div class="ml-3">
+                                        <p class="text-sm font-medium text-gray-900">Integración WhatsApp</p>
+                                        <p class="text-xs text-gray-500">₲. 80.000</p>
+                                    </div>
+                                </label>
+
+                                <label class="flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="checkbox" name="extra_seo" data-precio="150000" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                    <div class="ml-3">
+                                        <p class="text-sm font-medium text-gray-900">Optimización SEO</p>
+                                        <p class="text-xs text-gray-500">₲. 150.000</p>
+                                    </div>
+                                </label>
+
+                                <label class="flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="checkbox" name="extra_dominio" data-precio="70000" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                    <div class="ml-3">
+                                        <p class="text-sm font-medium text-gray-900">Dominio propio (.com.py)</p>
+                                        <p class="text-xs text-gray-500">₲. 70.000</p>
+                                    </div>
+                                </label>
+
+                                <label class="flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="checkbox" name="extra_panel" data-precio="300000" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                    <div class="ml-3">
+                                        <p class="text-sm font-medium text-gray-900">Panel administrativo</p>
+                                        <p class="text-xs text-gray-500">₲. 300.000</p>
+                                    </div>
+                                </label>
+
+                                <label class="flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors">
+                                    <input type="checkbox" name="extra_ssl" data-precio="95000" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                    <div class="ml-3">
+                                        <p class="text-sm font-medium text-gray-900">Certificado SSL Seguro</p>
+                                        <p class="text-xs text-gray-500">₲. 95.000</p>
+                                    </div>
+                                </label>
+
+                                <label class="flex items-center bg-white border border-gray-200 rounded-xl p-4 cursor-pointer hover:border-blue-400 transition-colors col-span-1 sm:col-span-2">
+                                    <input type="checkbox" name="extra_mantenimiento" data-precio="100000" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                    <div class="ml-3">
+                                        <p class="text-sm font-medium text-gray-900">Mantenimiento mensual premium</p>
+                                        <p class="text-xs text-gray-500">₲. 100.000 / mes</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Panel de Total Estimado (Ocupa 1 columna) -->
+                    <div class="bg-blue-600 text-white rounded-2xl p-6 space-y-6 md:sticky md:top-24 shadow-md">
+                        <div>
+                            <h4 class="text-sm font-bold uppercase tracking-widest text-blue-200">Presupuesto Estimado</h4>
+                            <p class="text-xs text-blue-100 mt-1">El valor final se ajustará según tus requerimientos específicos.</p>
+                        </div>
+                        
+                        <div class="border-t border-blue-500 pt-4">
+                            <div id="total-cotizacion" class="text-3xl font-black tracking-tight">
+                                ₲. 490.000
+                            </div>
+                            <span class="text-xs text-blue-200">IVA incluido</span>
+                        </div>
+
+                        <div class="pt-2">
+                            <a href="#contacto" class="block w-full text-center bg-white text-blue-600 hover:bg-blue-50 font-semibold px-4 py-3 rounded-xl transition-colors text-sm shadow-sm">
+                                Continuar con mi cotización
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        
+        </section>
+
+
+        <!-- ========================================== -->
+        <!-- SECTION: FORMULARIO DE CONTACTO            -->
+        <!-- ========================================== -->
+    <section id="contacto" class="py-20 bg-gray-900 text-white">
+                <!-- Registro de leads y consultas personalizadas -->
+
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado de Sección -->
+            <div class="text-center mb-12 space-y-3">
+                <h2 class="text-3xl font-extrabold text-white tracking-tight sm:text-4xl">
+                    Iniciá tu proyecto hoy
+                </h2>
+                <p class="text-lg text-gray-400">
+                    Completá el formulario y nos pondremos en contacto contigo para armar una propuesta a la medida de tu presupuesto.
+                </p>
+            </div>
+
+            <!-- Tarjeta del Formulario -->
+            <div class="relative bg-gray-800 border border-gray-700 rounded-3xl p-6 sm:p-10 shadow-xl">
+                
+                <!-- Mensaje de Confirmación (Oculto por defecto con 'hidden') -->
+                <div id="mensaje-confirmacion" class="hidden absolute inset-0 bg-gray-800 rounded-3xl p-6 sm:p-10 flex flex-col items-center justify-center text-center z-10 space-y-4 transition-all duration-300">
+                    <div class="w-16 h-16 bg-green-500/10 text-green-400 rounded-full flex items-center justify-center border border-green-500/20">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white">¡Presupuesto solicitado con éxito!</h3>
+                    <p class="text-gray-400 max-w-md">
+                        Recibimos tus datos correctamente. Nuestro equipo técnico revisará los detalles y te escribirá al correo o WhatsApp lo antes posible.
+                    </p>
+                    <button id="btn-reset-contacto" type="button" class="mt-2 text-sm text-blue-400 hover:underline">
+                        Enviar otra solicitud
+                    </button>
+                </div>
+
+                <!-- Formulario Real -->
+                <form id="form-presupuesto" novalidate class="space-y-6">
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Campo: Nombre -->
+                        <div class="space-y-2">
+                            <label for="nombre" class="block text-sm font-medium text-gray-300">
+                                Nombre completo <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" 
+                                class="w-full bg-gray-950 border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors">
+                            <p class="text-xs text-red-400 hidden" id="err-nombre">Por favor, ingresá tu nombre.</p>
+                        </div>
+
+                        <!-- Campo: Correo -->
+                        <div class="space-y-2">
+                            <label for="correo" class="block text-sm font-medium text-gray-300">
+                                Correo electrónico <span class="text-red-500">*</span>
+                            </label>
+                            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" 
+                                class="w-full bg-gray-950 border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors">
+                            <p class="text-xs text-red-400 hidden" id="err-correo">Ingresá un correo electrónico válido.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Campo: Teléfono -->
+                        <div class="space-y-2">
+                            <label for="telefono" class="block text-sm font-medium text-gray-300">
+                                Teléfono / WhatsApp <span class="text-red-500">*</span>
+                            </label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Ej. 0981 123456" 
+                                class="w-full bg-gray-950 border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors">
+                            <p class="text-xs text-red-400 hidden" id="err-telefono">Por favor, ingresá tu número de teléfono.</p>
+                        </div>
+
+                        <!-- Campo: Plan de Interés -->
+                        <div class="space-y-2">
+                            <label for="plan_interes" class="block text-sm font-medium text-gray-300">
+                                Plan de interés <span class="text-red-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <select id="plan_interes" name="plan_interes" 
+                                    class="w-full bg-gray-950 border border-gray-700 rounded-xl px-4 py-3 text-white appearance-none focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors">
+                                    <option value="">-- Seleccioná un plan --</option>
+                                    <option value="landing">Plan Landing (₲. 490.000)</option>
+                                    <option value="corporativo">Plan Corporativo (₲. 1.240.000)</option>
+                                    <option value="avanzado">Plan Avanzado (₲. 2.480.000)</option>
+                                    <option value="personalizado">Proyecto a Medida / Personalizado</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                                    <svg class="fill-current h-4 w-4" viewBox="0 0 20 20">
+                                        <path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <p class="text-xs text-red-400 hidden" id="err-plan">Seleccioná un plan de la lista.</p>
+                        </div>
+                    </div>
+
+                    <!-- Campo: Mensaje -->
+                    <div class="space-y-2">
+                        <label for="mensaje" class="block text-sm font-medium text-gray-300">
+                            Mensaje o detalles adicionales <span class="text-gray-500 text-xs">(Opcional)</span>
+                        </label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos brevemente sobre tu negocio o qué funcionalidades extras te gustaría incluir..." 
+                            class="w-full bg-gray-950 border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors resize-none"></textarea>
+                    </div>
+
+                    <!-- Botón de Envío -->
+                    <div class="pt-2">
+                        <button type="submit" 
+                            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-lg hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-gray-900">
+                            Solicitar Presupuesto Gratuito
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </section>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- SECTION: FOOTER                            -->
+    <!-- ========================================== -->
+    <footer class="bg-gray-950 text-gray-400 py-16 border-t border-gray-800">
+        <!-- Copyright, redes sociales y enlaces legales -->
+  
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Columna 1: Branding y Propósito -->
+                <div class="space-y-4">
+                    <a href="#" class="text-2xl font-black tracking-tight text-blue-500">
+                        DevStudio<span class="text-white">.py</span>
+                    </a>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        Ladrillo a ladrillo, sueño a sueño. Construimos software de alta calidad y soluciones web a medida para potenciar el crecimiento de las Pymes en Paraguay.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces Rápidos a Secciones -->
+                <div class="space-y-4">
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white">Enlaces rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Inicio</a></li>
+                        <li><a href="#servicios" class="hover:text-blue-400 transition-colors">Servicios</a></li>
+                        <li><a href="#planes" class="hover:text-blue-400 transition-colors">Planes</a></li>
+                        <li><a href="#cotizador" class="hover:text-blue-400 transition-colors">Cotizador</a></li>
+                        <li><a href="#contacto" class="hover:text-blue-400 transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Datos de Contacto Regionales -->
+                <div class="space-y-4">
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li class="flex items-start space-x-2">
+                            <span>📍</span>
+                            <span>Asunción, Paraguay</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <span>✉️</span>
+                            <a href="mailto:info@devstudio.com.py" class="hover:text-blue-400 transition-colors">info@devstudio.com.py</a>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <span>📱</span>
+                            <a href="https://wa.me/595981123456" target="_blank" class="hover:text-blue-400 transition-colors">+595 981 123456</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Redes Sociales en Texto Plano -->
+                <div class="space-y-4">
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white">Redes sociales</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>
+                            <a href="https://facebook.com" target="_blank" class="hover:text-blue-400 transition-colors flex items-center space-x-2">
+                                <span>•</span> <span>Facebook</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com" target="_blank" class="hover:text-blue-400 transition-colors flex items-center space-x-2">
+                                <span>•</span> <span>Instagram</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/595981123456" target="_blank" class="hover:text-blue-400 transition-colors flex items-center space-x-2">
+                                <span>•</span> <span>WhatsApp</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Línea de Copyright Obligatoria -->
+            <div class="border-t border-gray-800 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500 space-y-4 sm:space-y-0">
+                <div>
+                    © 2026 DevStudio Py. Todos los derechos reservados.
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:underline">Política de Privacidad</a>
+                    <a href="#" class="hover:underline">Términos de Servicio</a>
+                </div>
+            </div>
+
+        </div>
+    
+    </footer>
+ 
+
+</body>
+<script src="js/script.js"></script>
+</html>
